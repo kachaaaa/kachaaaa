@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Sergey
+# 👋 Hi, I'm Serhii
 
 🎯 **Junior QA Automation Engineer**  
 I specialize in automated testing of REST APIs using Python.
